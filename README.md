@@ -12,7 +12,7 @@ I am building up my knowledge in Networking, Linux, Python and some core concept
 
 This is a repository of my Cybersecurity learning experiences and work. It contains details of the exercises, technical projects, investigations and research that I have done.
 
-As I gain more knowledge and explore other aspects within the field of Cybersecurity the contents will continue to grow and become more challenging.
+As I gain more knowledge and explore other aspects within the field of Cybersecurity, the contents will continue to grow and become more challenging.
 
 ## Areas of Interest
 
