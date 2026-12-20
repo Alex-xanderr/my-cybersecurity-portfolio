@@ -27,7 +27,7 @@ Port 53 is commonly used by DNS. Therefore either the DNS service was down or th
 
 It was found that the problem with accessing the site was probably due to a DNS connectivity issue.
 
-The user could not resolve the domain name to an IP address without a successful DNS look up.
+The user could not resolve the domain name to an IP address without a successful DNS lookup.
 
 ## Skills Demonstrated
 
