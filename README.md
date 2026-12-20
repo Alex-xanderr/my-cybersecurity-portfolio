@@ -4,7 +4,7 @@ Welcome to my cybersecurity portfolio!
 
 ## About Me
 
-I am an aspiring Cybersecurity professional that has an interest in Cloud Security and understanding how cloud environments are protected for the user, data and infrastructure.
+I am an aspiring Cybersecurity professional interested in Cloud Security and understanding how cloud environments are protected for the user, data and infrastructure.
 
 I am building up my knowledge in Networking, Linux, Python and some core concepts around Cybersecurity. I have strong communication and analytical skills which I would like to utilise as I continue to learn and explore the challenges within this industry and build my skills in the field.
 
