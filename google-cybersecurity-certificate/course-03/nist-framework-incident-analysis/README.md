@@ -6,6 +6,8 @@ This project is about analysing a network security incident which an organizatio
 
 The incident was due to an attacker sending lots of ICMP packets to the network. Using the five functions of the NIST Cybersecurity Framework the analysis looks at how the organisation identified, protected, detected, responded and recovered from the incident.
 
+This analysis follows the five-function model used in the original course activity. The updated NIST Cybersecurity Framework 2.0 includes Govern as an additional sixth function.
+
 ## Objectives
 
 The objectives of this activity were to:
