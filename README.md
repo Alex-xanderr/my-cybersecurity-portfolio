@@ -4,15 +4,15 @@ Welcome to my cybersecurity portfolio!
 
 ## About Me
 
-I am an aspiring cybersecurity professional with an interest in cloud security and understanding how cloud environments are secured to protect users, data and infrastructure.
+I am an aspiring Cybersecurity professional that has an interest in Cloud Security and understanding how cloud environments are protected for the user, data and infrastructure.
 
-I am currently building my technical foundation in networking, Linux and Python, while developing my understanding of core cybersecurity concepts. I bring strong communication and analytical skills, and I am eager to apply these strengths as I continue learning, exploring security challenges and developing my skills in the field.
+I am building up my knowledge in Networking, Linux, Python and some core concepts around Cybersecurity. I have strong communication and analytical skills which I would like to utilise as I continue to learn and explore the challenges within this industry and build my skills in the field.
 
 ## About This Repository
 
-This repository serves as a collection of my cybersecurity learning experiences and practical work. It documents my progress through hands-on exercises, technical projects, security investigations and research.
+This is a repository of my Cybersecurity learning experiences and work. It contains details of the exercises, technical projects, investigations and research that I have done.
 
-The contents will continue to evolve as I develop new skills, explore different areas of cybersecurity and take on more challenging projects.
+As I gain more knowledge and explore other aspects within the field of Cybersecurity the contents will continue to grow and become more challenging.
 
 ## Areas of Interest
 
