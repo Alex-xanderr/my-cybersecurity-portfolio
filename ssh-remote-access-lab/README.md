@@ -210,7 +210,8 @@ I have looked at how this works but I did not actually implement it in this expe
 
 ## 7. Challenges and Troubleshooting
 
-A challenge that I faced was an initial connection failure through ConnectBot.
+My first connection from ConnectBot failed. I checked that the SSH service was running and listening on port 22. The system logs then showed that my firewall (UFW) was blocking my phone. I kept the firewall on, added a narrow rule to allow the connection, and logged in successfully.
+
 
 Instead of immediately changing configurations, I investigated different parts of the connection process.
 
